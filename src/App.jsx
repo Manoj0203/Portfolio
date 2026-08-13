@@ -89,7 +89,7 @@ const PROJECTS = [
   },
   {
     name: 'Memo',
-    tag: 'Production · 450+ installs',
+    tag: 'Production · 500+ installs',
     desc: 'A note-taking app with offline-first local storage and optional multi-user collaboration on shared notes via network sync.',
     stack: ['React Native', 'AsyncStorage', 'Firebase'],
   },
