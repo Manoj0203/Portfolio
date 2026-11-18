@@ -77,7 +77,7 @@ const EXPERIENCE = [
 const PROJECTS = [
   {
     name: 'UniFy',
-    tag: 'Production · 3,000+ users',
+    tag: 'Production · 4.8k+ users',
     desc: 'An all-in-one student platform — calendar events, community talks, an internals tracker, a Previous Year Questions bot, and a Know Your Professors directory. Built as end-to-end developer.',
     stack: ['Flutter', 'Firebase', 'Cloudinary', 'Node.js'],
   },
@@ -89,7 +89,7 @@ const PROJECTS = [
   },
   {
     name: 'Memo',
-    tag: 'Production · 450+ installs',
+    tag: 'Production · 1.16k+ installs',
     desc: 'A note-taking app with offline-first local storage and optional multi-user collaboration on shared notes via network sync.',
     stack: ['React Native', 'AsyncStorage', 'Firebase'],
   },
@@ -103,10 +103,10 @@ const PROJECTS = [
 
 const SKILLS = [
   { group: 'Mobile', items: ['React Native', 'Flutter', 'Android Studio'] },
-  { group: 'AI / ML', items: ['RAG', 'LSTM', 'Variational Autoencoders', 'LLM Integration'] },
-  { group: 'Databases', items: ['Firebase', 'MongoDB', 'MySQL', 'Oracle SQL'] },
+  { group: 'AI / ML', items: ['RAG', 'LSTM', 'Variational Autoencoders', 'LLM Integration', 'Data Processing'] },
+  { group: 'Databases', items: ['Firebase Firestore', 'MongoDB', 'MySQL', 'Oracle SQL', 'Firebase RealTime Database'] },
   { group: 'Cloud & Storage', items: ['Cloudflare R2', 'Cloudinary', 'Firebase Functions'] },
-  { group: 'Languages', items: ['Python', 'Java', 'JavaScript', 'C++'] },
+  { group: 'Languages', items: ['Python', 'Java', 'JavaScript', 'C++', 'Dart'] },
   { group: 'Tools', items: ['Git', 'GitHub', 'VS Code', 'OpenCTI'] },
 ];
 
@@ -225,10 +225,11 @@ export default function App() {
             viewport={{ once: true, amount: 0.4 }}
             transition={{ duration: 0.6, delay: 0.1 }}
           >
-            <div className="fact"><span>3,000+</span>active users on UniFy</div>
-            <div className="fact"><span>450+</span>installs on Memo</div>
-            <div className="fact"><span>7.48</span>CGPA · ICT, SASTRA</div>
+            <div className="fact"><span>4,800+</span>active users on UniFy</div>
+            <div className="fact"><span>1,160+</span>installs on Memo</div>
+            <div className="fact"><span>7.49</span>CGPA · ICT, SASTRA</div>
             <div className="fact"><span>2026</span>SIH college-round qualifier, Team Lead</div>
+            
           </motion.div>
         </div>
       </Section>
@@ -324,7 +325,7 @@ export default function App() {
             </p>
             <ul className="contact-list">
               <li><FiMail /> <a href="mailto:nmanoj0212@gmail.com">nmanoj0212@gmail.com</a></li>
-              <li><FiPhone /> <a href="tel:+918438582007">+91 84385 82007</a></li>
+              {/* <li><FiPhone /> <a href="tel:+918438582007">+91 84385 82007</a></li> */}
               <li><FiMapPin /> Madurai, Tamil Nadu, India</li>
               <li><FiGithub /> <a href="https://github.com/Manoj0203" target="_blank" rel="noreferrer">GitHub profile</a></li>
               <li><FiLinkedin /> <a href="https://www.linkedin.com/in/manoj-navaneethakrishnan-229576327/" target="_blank" rel="noreferrer">LinkedIn profile</a></li>
@@ -354,11 +355,12 @@ function ContactForm() {
   const handleSubmit = (e) => {
     e.preventDefault();
     const subject = encodeURIComponent(`Portfolio enquiry from ${values.name || 'a visitor'}`);
-    const body = encodeURIComponent(
-      `${values.message}\n\n— ${values.name} (${values.email})`,
-    );
-    window.location.href = `mailto:nmanoj0212@gmail.com?subject=${subject}&body=${body}`;
+    const body = encodeURIComponent(`${values.message}\n\n— ${values.name} (${values.email})`);
+    window.open(`https://mail.google.com/mail/?view=cm&fs=1&to=nmanoj0212@gmail.com&su=${subject}&body=${body}`, '_blank');
+
+    setValues({ name: '', email: '', message: '' })
   };
+
 
   return (
     <motion.form
