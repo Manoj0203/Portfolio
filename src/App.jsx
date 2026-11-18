@@ -77,7 +77,7 @@ const EXPERIENCE = [
 const PROJECTS = [
   {
     name: 'UniFy',
-    tag: 'Production · 3,000+ users',
+    tag: 'Production · 4,500+ users',
     desc: 'An all-in-one student platform — calendar events, community talks, an internals tracker, a Previous Year Questions bot, and a Know Your Professors directory. Built as end-to-end developer.',
     stack: ['Flutter', 'Firebase', 'Cloudinary', 'Node.js'],
   },
@@ -89,7 +89,7 @@ const PROJECTS = [
   },
   {
     name: 'Memo',
-    tag: 'Production · 500+ installs',
+    tag: 'Production · 1.16k+ installs',
     desc: 'A note-taking app with offline-first local storage and optional multi-user collaboration on shared notes via network sync.',
     stack: ['React Native', 'AsyncStorage', 'Firebase'],
   },
