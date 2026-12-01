@@ -94,6 +94,12 @@ const PROJECTS = [
     stack: ['React Native', 'AsyncStorage', 'Firebase'],
   },
   {
+    name: 'TripZen',
+    tag: 'In Testing',
+    desc: 'An app that simplifies bill splitting by allowing users to divide the amount based on each individual’s share, either 1x or 0.25x. or 0.5 or 0.75 ',
+    stack: ['React Native', 'Firebase', 'AsyncStorage'],
+  },
+  {
     name: 'Connect',
     tag: 'Production',
     desc: 'A social networking app for posts, discussions and media uploads, built around real-time interaction between users.',
@@ -103,7 +109,7 @@ const PROJECTS = [
 
 const SKILLS = [
   { group: 'Mobile', items: ['React Native', 'Flutter', 'Android Studio'] },
-  { group: 'AI / ML', items: ['RAG', 'LSTM', 'Variational Autoencoders', 'LLM Integration', 'Data Processing'] },
+  { group: 'AI / ML', items: ['RAG', 'LSTM', 'Variational Autoencoders', 'LLM', 'Data Processing', 'Agentic AI'] },
   { group: 'Databases', items: ['Firebase Firestore', 'MongoDB', 'MySQL', 'Oracle SQL', 'Firebase RealTime Database'] },
   { group: 'Cloud & Storage', items: ['Cloudflare R2', 'Cloudinary', 'Firebase Functions'] },
   { group: 'Languages', items: ['Python', 'Java', 'JavaScript', 'C++', 'Dart'] },
